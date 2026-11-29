@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0001-two-sum) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2974-minimum-number-game](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2974-minimum-number-game) |
 ## Sorting
 |  |
