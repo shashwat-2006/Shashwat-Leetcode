@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0001-two-sum) |
+| [1550-three-consecutive-odds](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/1550-three-consecutive-odds) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
