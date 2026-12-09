@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0258-add-digits) |
 | [2974-minimum-number-game](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2974-minimum-number-game) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -50,4 +52,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
