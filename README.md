@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0001-two-sum) |
+| [0682-baseball-game](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0682-baseball-game) |
 | [1550-three-consecutive-odds](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/1550-three-consecutive-odds) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0682-baseball-game) |
 | [2974-minimum-number-game](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/2974-minimum-number-game) |
 ## Hash Table
 |  |
@@ -63,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1486-xor-operation-in-an-array](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/1486-xor-operation-in-an-array) |
+## Stack
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/shashwat-2006/Shashwat-Leetcode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
